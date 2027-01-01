@@ -1,0 +1,11 @@
+RetroLCD is a faithful tribute to classic 1990s brick-game and handheld LCD consoles.
+
+Enjoy timeless arcade classics on an authentic segmented LCD matrix with tactile on-screen physical buttons and switchable retro console shells.
+
+Features:
+- Authentic 1990s segmented LCD display feel
+- Multiple classic handheld games built in
+- Switchable console skins (GameBoy Classic, Classic Blue, Retro Orange)
+- 100% free, open-source (GPL-3.0), no ads, no trackers, no microtransactions
+
+Built by HogWorks (https://hogworks.de).

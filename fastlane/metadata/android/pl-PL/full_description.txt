@@ -1,0 +1,11 @@
+RetroLCD to wierny hołd dla klasycznych kieszonkowych konsol LCD (brick game) z lat 90.
+
+Graj w ponadczasowe klasyki zręcznościowe na autentycznej matrycy LCD z fizycznym układem przycisków i wymiennymi obudowami konsoli.
+
+Funkcje:
+- Autentyczny wygląd segmentowego wyświetlacza LCD z lat 90.
+- Wiele klasycznych gier w jednej konsolce
+- Wymienne skórki konsoli (GameBoy, Classic Blue, Retro Orange)
+- 100% darmowa, open-source (GPL-3.0), bez reklam i bez mikropłatności
+
+Stworzone przez HogWorks (https://hogworks.de).

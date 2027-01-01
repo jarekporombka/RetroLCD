@@ -1,0 +1,11 @@
+RetroLCD ist eine liebevolle Hommage an die klassischen Handheld- und Brick-Game-Konsolen der 1990er Jahre.
+
+Spiele zeitlose Retro-Klassiker auf einer authentischen LCD-Matrix mit taktilen Tasten und wechselbaren Konsolen-Gehäusen.
+
+Features:
+- Authentische 90er-Jahre LCD-Segmentoptik
+- Mehrere klassische Handheld-Spiele enthalten
+- Wechselbare Konsolen-Skins (Classic, Blau, Retro Orange)
+- 100 % kostenlos, Open-Source (GPL-3.0), ohne Werbung, ohne Tracker
+
+Entwickelt von HogWorks (https://hogworks.de).
