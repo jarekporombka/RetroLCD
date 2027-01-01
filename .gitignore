@@ -1,0 +1,8 @@
+# Godot 4+ specific ignores
+.godot/
+*.apk
+*.apk.idsig
+*.keystore
+*.jks
+*.pass
+_reference/
